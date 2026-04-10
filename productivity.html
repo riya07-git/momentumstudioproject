@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Momentum Studio Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body class="page-productivity">
+    <div class="background-noise"></div>
+    <div class="app-shell">
+      <aside class="sidebar glass-card" id="sidebar">
+        <div>
+          <div class="brand"><div class="brand-mark">MS</div><div><h1>Momentum Studio</h1><p>Creative Productivity OS</p></div></div>
+          <nav class="nav-list">
+            <a class="nav-item" href="/index.html"><span class="nav-icon">OV</span><span>Overview</span></a>
+            <a class="nav-item is-active" href="/productivity.html"><span class="nav-icon">PL</span><span>Planner</span></a>
+            <a class="nav-item" href="/focus.html"><span class="nav-icon">FC</span><span>Focus Room</span></a>
+            <a class="nav-item" href="/health.html"><span class="nav-icon">EN</span><span>Energy Lab</span></a>
+            <a class="nav-item" href="/database.html"><span class="nav-icon">DB</span><span>Data Vault</span></a>
+          </nav>
+        </div>
+        <div class="sidebar-footer glass-panel"><p>Planner</p><strong>Action Board</strong><span>Capture tasks and reflection notes side by side.</span></div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar glass-card">
+          <div class="topbar-left">
+            <button class="menu-button" id="menuButton" aria-label="Toggle sidebar"><span></span><span></span><span></span></button>
+            <div><p class="eyebrow">Planner</p><h2>Task board with reflection</h2></div>
+          </div>
+          <div class="profile-chip"><div class="avatar"></div><div><strong id="profileName">Riya</strong><span>Planning Mode</span></div></div>
+        </header>
+
+        <section class="hero glass-card fade-in">
+          <div>
+            <p class="eyebrow">Creative planning</p>
+            <h3>Balance execution with quick reflection so your day keeps a narrative, not just a checklist.</h3>
+            <p class="hero-copy">Add tasks on the left, then log one short highlight to keep momentum visible over time.</p>
+          </div>
+          <div class="hero-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-core"><strong id="productivityCompletion">0%</strong><span>Completion</span></div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Add task</p><h3>Create a new move</h3></div></div>
+            <form class="form-grid form-grid-compact" id="taskForm">
+              <label><span>Task</span><input type="text" id="taskTitleInput" required /></label>
+              <label><span>Category</span><select id="taskCategoryInput"><option>Deep Work</option><option>Admin</option><option>Health</option><option>Learning</option></select></label>
+              <button class="btn" type="submit">Add Task</button>
+            </form>
+          </section>
+
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Reflection log</p><h3>Daily micro journal</h3></div></div>
+            <form class="form-grid" id="journalForm">
+              <label><span>Date</span><input type="date" id="journalDateInput" value="2026-04-10" /></label>
+              <label><span>Mood</span><select id="journalMoodInput"><option>Focused</option><option>Balanced</option><option>Energetic</option><option>Reflective</option></select></label>
+              <label style="grid-column: 1 / -1"><span>Highlight</span><textarea id="journalHighlightInput" placeholder="What moved forward today?" required></textarea></label>
+              <button class="btn" type="submit">Save Reflection</button>
+            </form>
+          </section>
+        </section>
+
+        <section class="dashboard-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Task stream</p><h3>Persistent task list</h3></div></div>
+            <ul class="task-list" id="productivityTaskList"></ul>
+          </section>
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Reflection archive</p><h3>Recent journal entries</h3></div></div>
+            <div class="journal-list" id="journalList"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

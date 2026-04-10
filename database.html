@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Momentum Studio Data Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body class="page-database">
+    <div class="background-noise"></div>
+    <div class="app-shell">
+      <aside class="sidebar glass-card" id="sidebar">
+        <div>
+          <div class="brand"><div class="brand-mark">MS</div><div><h1>Momentum Studio</h1><p>Creative Productivity OS</p></div></div>
+          <nav class="nav-list">
+            <a class="nav-item" href="/index.html"><span class="nav-icon">OV</span><span>Overview</span></a>
+            <a class="nav-item" href="/productivity.html"><span class="nav-icon">PL</span><span>Planner</span></a>
+            <a class="nav-item" href="/focus.html"><span class="nav-icon">FC</span><span>Focus Room</span></a>
+            <a class="nav-item" href="/health.html"><span class="nav-icon">EN</span><span>Energy Lab</span></a>
+            <a class="nav-item is-active" href="/database.html"><span class="nav-icon">DB</span><span>Data Vault</span></a>
+          </nav>
+        </div>
+        <div class="sidebar-footer glass-panel"><p>Database</p><strong>Persistent Store</strong><span>See the persistence layer that keeps the tracker alive across refreshes.</span></div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar glass-card">
+          <div class="topbar-left">
+            <button class="menu-button" id="menuButton" aria-label="Toggle sidebar"><span></span><span></span><span></span></button>
+            <div><p class="eyebrow">Data Vault</p><h2>Tracker persistence overview</h2></div>
+          </div>
+          <div class="profile-chip"><div class="avatar"></div><div><strong id="profileName">Riya</strong><span>System View</span></div></div>
+        </header>
+
+        <section class="hero glass-card fade-in">
+          <div>
+            <p class="eyebrow">Stored state</p>
+            <h3>This page makes the database visible so the project feels like a full application, not just static screens.</h3>
+            <p class="hero-copy">Tasks, health metrics, focus sessions, habits, and journal notes are all being stored in a persistent local data store.</p>
+            <div class="database-note glass-panel"><strong>Database file</strong><p class="database-path" id="databaseStatus"></p></div>
+          </div>
+          <div class="hero-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-core"><strong>DATA</strong><span>Persistent core</span></div>
+          </div>
+        </section>
+
+        <section class="metrics-grid fade-in">
+          <article class="kpi-card glass-card"><span class="eyebrow">Health rows</span><strong id="databaseHealthValue">0</strong></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Task rows</span><strong id="databaseTaskValue">0</strong></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Timeline rows</span><strong id="databaseTimelineValue">0</strong></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Focus rows</span><strong id="databaseFocusValue">0</strong></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Habit rows</span><strong id="databaseHabitValue">0</strong></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Journal rows</span><strong id="databaseJournalValue">0</strong></article>
+        </section>
+
+        <section class="panel glass-card fade-in">
+          <div class="panel-head"><div><p class="eyebrow">Table preview</p><h3>Recent data snapshots</h3></div></div>
+          <table class="database-table">
+            <thead>
+              <tr><th>Table</th><th>Preview</th></tr>
+            </thead>
+            <tbody id="databasePreview"></tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
+

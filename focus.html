@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Momentum Studio Focus Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body class="page-focus">
+    <div class="background-noise"></div>
+    <div class="app-shell">
+      <aside class="sidebar glass-card" id="sidebar">
+        <div>
+          <div class="brand"><div class="brand-mark">MS</div><div><h1>Momentum Studio</h1><p>Creative Productivity OS</p></div></div>
+          <nav class="nav-list">
+            <a class="nav-item" href="/index.html"><span class="nav-icon">OV</span><span>Overview</span></a>
+            <a class="nav-item" href="/productivity.html"><span class="nav-icon">PL</span><span>Planner</span></a>
+            <a class="nav-item is-active" href="/focus.html"><span class="nav-icon">FC</span><span>Focus Room</span></a>
+            <a class="nav-item" href="/health.html"><span class="nav-icon">EN</span><span>Energy Lab</span></a>
+            <a class="nav-item" href="/database.html"><span class="nav-icon">DB</span><span>Data Vault</span></a>
+          </nav>
+        </div>
+        <div class="sidebar-footer glass-panel"><p>Focus Room</p><strong>Animated Scenes</strong><span>Track sessions while working inside motion-based ambient video layouts.</span></div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar glass-card">
+          <div class="topbar-left">
+            <button class="menu-button" id="menuButton" aria-label="Toggle sidebar"><span></span><span></span><span></span></button>
+            <div><p class="eyebrow">Focus Room</p><h2>Timer, scenes, and session logging</h2></div>
+          </div>
+          <div class="profile-chip"><div class="avatar"></div><div><strong id="profileName">Riya</strong><span>Deep Work Mode</span></div></div>
+        </header>
+
+        <section class="hero glass-card fade-in">
+          <div>
+            <p class="eyebrow">Ambient work</p>
+            <h3>Use animated video scenes to create a stronger atmosphere before you start a focus sprint.</h3>
+            <p class="hero-copy">This page combines a Pomodoro-style timer, saved focus sessions, and a scene library with moving visuals.</p>
+          </div>
+          <div class="hero-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-core"><strong id="timerDisplay">25:00</strong><span>Focus timer</span></div>
+          </div>
+        </section>
+
+        <section class="metrics-grid fade-in">
+          <article class="kpi-card glass-card"><span class="eyebrow">Minutes</span><strong id="focusMinutesValue">0 min</strong><p class="panel-subcopy">Total logged focus time</p></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Sessions</span><strong id="focusSessionsValue">0</strong><p class="panel-subcopy">Recorded deep-work blocks</p></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Longest</span><strong id="focusLongestValue">0 min</strong><p class="panel-subcopy">Best single session</p></article>
+          <article class="kpi-card glass-card"><span class="eyebrow">Weekly goal</span><strong id="focusGoalValue">0%</strong><div class="progress"><div class="progress-bar" id="focusGoalBar"></div></div></article>
+        </section>
+
+        <section class="dashboard-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Timer controls</p><h3>Protect one clean block</h3></div></div>
+            <div class="timer-actions"><button class="btn" id="startTimer">Start</button><button class="ghost-btn" id="resetTimer">Reset</button></div>
+            <div style="height: 20px"></div>
+            <form class="form-grid" id="focusForm">
+              <label><span>Session title</span><input type="text" id="focusTitleInput" placeholder="Prototype sprint" required /></label>
+              <label><span>Minutes</span><input type="number" id="focusMinutesInput" min="5" value="25" required /></label>
+              <label><span>Tag</span><select id="focusTagInput"><option>Deep Work</option><option>Reading</option><option>Design</option><option>Study</option></select></label>
+              <label><span>Day label</span><input type="text" id="focusDayInput" value="Friday" required /></label>
+              <button class="btn" type="submit">Save Session</button>
+            </form>
+          </section>
+
+          <section class="panel glass-card timeline-section">
+            <div class="panel-head"><div><p class="eyebrow">Session feed</p><h3>Recent focus sessions</h3></div></div>
+            <div class="timeline" id="focusSessionList"></div>
+          </section>
+        </section>
+
+        <section class="panel glass-card fade-in">
+          <div class="panel-head"><div><p class="eyebrow">Animated video library</p><h3>Ambient scenes for deep work</h3></div></div>
+          <div class="scene-grid" id="sceneGrid"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

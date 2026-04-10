@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Momentum Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body class="page-dashboard">
+    <div class="background-noise"></div>
+    <div class="app-shell">
+      <aside class="sidebar glass-card" id="sidebar">
+        <div>
+          <div class="brand">
+            <div class="brand-mark">MS</div>
+            <div><h1>Momentum Studio</h1><p>Creative Productivity OS</p></div>
+          </div>
+          <nav class="nav-list">
+            <a class="nav-item is-active" href="/index.html"><span class="nav-icon">OV</span><span>Overview</span></a>
+            <a class="nav-item" href="/productivity.html"><span class="nav-icon">PL</span><span>Planner</span></a>
+            <a class="nav-item" href="/focus.html"><span class="nav-icon">FC</span><span>Focus Room</span></a>
+            <a class="nav-item" href="/health.html"><span class="nav-icon">EN</span><span>Energy Lab</span></a>
+            <a class="nav-item" href="/database.html"><span class="nav-icon">DB</span><span>Data Vault</span></a>
+          </nav>
+        </div>
+        <div class="sidebar-footer glass-panel">
+          <p>Flow State</p>
+          <strong>Studio View</strong>
+          <span>Your tasks, recovery, scenes, and reflections are linked in one tracker.</span>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar glass-card">
+          <div class="topbar-left">
+            <button class="menu-button" id="menuButton" aria-label="Toggle sidebar"><span></span><span></span><span></span></button>
+            <div><p class="eyebrow">Overview</p><h2>Design-led productivity dashboard</h2></div>
+          </div>
+          <div class="topbar-right">
+            <div class="profile-chip"><div class="avatar"></div><div><strong id="profileName">Riya</strong><span>Studio Operator</span></div></div>
+          </div>
+        </header>
+
+        <section class="hero glass-card fade-in">
+          <div>
+            <p class="eyebrow">Momentum pulse</p>
+            <h3>Build rhythm, protect focus, and review your week like a creator instead of a spreadsheet.</h3>
+            <p class="hero-copy">Momentum Studio combines planning, focus scenes, wellbeing tracking, and reflection notes in one expressive multi-page workspace.</p>
+            <div class="hero-badges">
+              <div class="metric-pill glass-panel"><span>Scene library</span><strong id="sceneCountValue">0 scenes</strong></div>
+              <div class="metric-pill glass-panel"><span>Habit pulse</span><strong id="habitPulseValue">0/0</strong></div>
+            </div>
+          </div>
+          <div class="hero-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-core"><strong id="syncScore">0%</strong><span>Daily sync</span></div>
+          </div>
+        </section>
+
+        <section class="stats-grid fade-in">
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">ST</span><span>Steps</span></div><strong id="stepsValue">0</strong><p id="stepsMeta" class="stat-copy"></p><div class="progress"><div class="progress-bar" id="stepsBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">WT</span><span>Water</span></div><strong id="waterValue">0</strong><p id="waterMeta" class="stat-copy"></p><div class="progress"><div class="progress-bar" id="waterBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">SL</span><span>Sleep</span></div><strong id="sleepValue">0</strong><p id="sleepMeta" class="stat-copy"></p><div class="progress"><div class="progress-bar" id="sleepBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">CL</span><span>Calories</span></div><strong id="calorieValue">0</strong><p id="calorieMeta" class="stat-copy"></p><div class="progress"><div class="progress-bar" id="calorieBar"></div></div></article>
+        </section>
+
+        <section class="dashboard-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Planner snapshot</p><h3>Priority tasks</h3></div><a class="btn link-btn" href="/productivity.html">Open Planner</a></div>
+            <ul class="task-list" id="dashboardTaskList"></ul>
+            <div class="completion-card glass-panel"><div><span>Task completion</span><strong id="taskCompletionValue">0%</strong></div><div class="progress"><div class="progress-bar" id="taskCompletionBar"></div></div></div>
+          </section>
+
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Animated focus</p><h3>Featured motion scene</h3></div><a class="ghost-btn link-btn" href="/focus.html">Open Focus Room</a></div>
+            <div class="feature-video">
+              <iframe src="https://www.youtube.com/embed/jfKfPfyJRdk?si=overview" title="Animated focus video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              <div class="video-overlay"></div>
+            </div>
+            <p class="hero-copy">Animated ambient videos make the project feel more alive while giving you a quick path into deep-work scenes.</p>
+          </section>
+        </section>
+
+        <section class="insight-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Weekly rhythm</p><h3>Habit and energy preview</h3></div><a class="ghost-btn link-btn" href="/health.html">Open Energy Lab</a></div>
+            <div class="habit-list" id="habitList"></div>
+          </section>
+
+          <section class="panel glass-card timeline-section">
+            <div class="panel-head"><div><p class="eyebrow">Live timeline</p><h3>Daily flow</h3></div></div>
+            <div class="timeline" id="timelineList"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

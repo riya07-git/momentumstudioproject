@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Momentum Studio Energy Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body class="page-health">
+    <div class="background-noise"></div>
+    <div class="app-shell">
+      <aside class="sidebar glass-card" id="sidebar">
+        <div>
+          <div class="brand"><div class="brand-mark">MS</div><div><h1>Momentum Studio</h1><p>Creative Productivity OS</p></div></div>
+          <nav class="nav-list">
+            <a class="nav-item" href="/index.html"><span class="nav-icon">OV</span><span>Overview</span></a>
+            <a class="nav-item" href="/productivity.html"><span class="nav-icon">PL</span><span>Planner</span></a>
+            <a class="nav-item" href="/focus.html"><span class="nav-icon">FC</span><span>Focus Room</span></a>
+            <a class="nav-item is-active" href="/health.html"><span class="nav-icon">EN</span><span>Energy Lab</span></a>
+            <a class="nav-item" href="/database.html"><span class="nav-icon">DB</span><span>Data Vault</span></a>
+          </nav>
+        </div>
+        <div class="sidebar-footer glass-panel"><p>Energy Lab</p><strong>Recovery Signals</strong><span>Update your body metrics and keep streak-driven habits visible.</span></div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar glass-card">
+          <div class="topbar-left">
+            <button class="menu-button" id="menuButton" aria-label="Toggle sidebar"><span></span><span></span><span></span></button>
+            <div><p class="eyebrow">Energy Lab</p><h2>Recovery and habit rhythm</h2></div>
+          </div>
+          <div class="profile-chip"><div class="avatar"></div><div><strong id="profileName">Riya</strong><span>Recovery Mode</span></div></div>
+        </header>
+
+        <section class="hero glass-card fade-in">
+          <div>
+            <p class="eyebrow">Body metrics</p>
+            <h3>Productivity gets stronger when your recovery data is treated like part of the system.</h3>
+            <p class="hero-copy">Track steps, water, sleep, and calories, then use habit streaks to keep the basics automatic.</p>
+            <div class="hero-badges">
+              <div class="metric-pill glass-panel"><span>Best streak</span><strong id="habitStreakValue">0 days</strong></div>
+              <div class="metric-pill glass-panel"><span>Habit completion</span><strong id="habitCompletionValue">0%</strong></div>
+            </div>
+          </div>
+          <div class="hero-pulse">
+            <div class="pulse-ring"></div>
+            <div class="pulse-core"><strong id="healthSyncScore">0%</strong><span>Recovery sync</span></div>
+          </div>
+        </section>
+
+        <section class="stats-grid fade-in">
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">ST</span><span>Steps</span></div><strong id="healthStepsValue">0</strong><p id="healthStepsMeta"></p><div class="progress"><div class="progress-bar" id="healthStepsBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">WT</span><span>Water</span></div><strong id="healthWaterValue">0</strong><p id="healthWaterMeta"></p><div class="progress"><div class="progress-bar" id="healthWaterBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">SL</span><span>Sleep</span></div><strong id="healthSleepValue">0</strong><p id="healthSleepMeta"></p><div class="progress"><div class="progress-bar" id="healthSleepBar"></div></div></article>
+          <article class="stat-card glass-card"><div class="stat-head"><span class="stat-icon">CL</span><span>Calories</span></div><strong id="healthCaloriesValue">0</strong><p id="healthCaloriesMeta"></p><div class="progress"><div class="progress-bar" id="healthCaloriesBar"></div></div></article>
+        </section>
+
+        <section class="dashboard-grid fade-in">
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Update energy</p><h3>Save body metrics</h3></div></div>
+            <form class="form-grid" id="healthForm">
+              <label><span>Steps</span><input type="number" id="stepsInput" min="0" /></label>
+              <label><span>Step goal</span><input type="number" id="stepGoalInput" min="1000" /></label>
+              <label><span>Water</span><input type="number" id="waterInput" min="0" step="0.1" /></label>
+              <label><span>Water goal</span><input type="number" id="waterGoalInput" min="1" step="0.1" /></label>
+              <label><span>Sleep</span><input type="number" id="sleepInput" min="0" step="0.1" /></label>
+              <label><span>Sleep goal</span><input type="number" id="sleepGoalInput" min="1" step="0.1" /></label>
+              <label><span>Calories</span><input type="number" id="caloriesInput" min="0" /></label>
+              <label><span>Calorie goal</span><input type="number" id="calorieGoalInput" min="0" /></label>
+              <button class="btn" type="submit">Save Energy Data</button>
+            </form>
+          </section>
+          <section class="panel glass-card">
+            <div class="panel-head"><div><p class="eyebrow">Habit engine</p><h3>Streak-based essentials</h3></div></div>
+            <div class="habit-list" id="habitList"></div>
+          </section>
+        </section>
+
+        <section class="panel glass-card timeline-section fade-in">
+          <div class="panel-head"><div><p class="eyebrow">Movement guide</p><h3>Workout recommendations</h3></div></div>
+          <div class="timeline" id="workoutList"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

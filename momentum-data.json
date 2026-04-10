@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "id": 1,
+    "name": "Riya",
+    "syncScore": 88
+  },
+  "stats": {
+    "steps": 8420,
+    "stepGoal": 10000,
+    "water": 6.2,
+    "waterGoal": 8,
+    "sleep": 7.5,
+    "sleepGoal": 8,
+    "calories": 1980,
+    "calorieGoal": 2200
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Ship the dashboard refresh",
+      "category": "Deep Work",
+      "done": 1
+    },
+    {
+      "id": 2,
+      "title": "Record product walkthrough",
+      "category": "Admin",
+      "done": 0
+    },
+    {
+      "id": 3,
+      "title": "Plan tomorrow's focus scene",
+      "category": "Learning",
+      "done": 0
+    }
+  ],
+  "timeline": [
+    {
+      "id": 1,
+      "timeLabel": "07:00 AM",
+      "title": "Morning map",
+      "detail": "Planned the three most important tasks before opening chat and email."
+    },
+    {
+      "id": 2,
+      "timeLabel": "10:30 AM",
+      "title": "Design sprint",
+      "detail": "Finished a focused layout pass with distraction-free timer blocks."
+    },
+    {
+      "id": 3,
+      "timeLabel": "04:45 PM",
+      "title": "Review reset",
+      "detail": "Closed the day with journaling and tomorrow's first task already chosen."
+    }
+  ],
+  "workouts": [
+    {
+      "id": 1,
+      "bodyPart": "Upper Body",
+      "title": "Desk reset flow",
+      "detail": "Neck release, shoulder circles, and light push work for 12 minutes."
+    },
+    {
+      "id": 2,
+      "bodyPart": "Lower Body",
+      "title": "Walk and stretch",
+      "detail": "Short brisk walk with calf, hamstring, and hip mobility sequence."
+    },
+    {
+      "id": 3,
+      "bodyPart": "Recovery",
+      "title": "Evening unwind",
+      "detail": "Breathing, spinal twist, and hydration check before sleep."
+    }
+  ],
+  "focusSessions": [
+    {
+      "id": 1,
+      "dayLabel": "Monday",
+      "title": "Prototype sprint",
+      "minutes": 50,
+      "tag": "Design"
+    },
+    {
+      "id": 2,
+      "dayLabel": "Tuesday",
+      "title": "Reading block",
+      "minutes": 35,
+      "tag": "Study"
+    },
+    {
+      "id": 3,
+      "dayLabel": "Wednesday",
+      "title": "Client revisions",
+      "minutes": 45,
+      "tag": "Deep Work"
+    }
+  ],
+  "habits": [
+    {
+      "id": 1,
+      "name": "Morning planning",
+      "streak": 7,
+      "completedToday": 1,
+      "accent": "#7df9ff"
+    },
+    {
+      "id": 2,
+      "name": "Inbox zero sprint",
+      "streak": 4,
+      "completedToday": 0,
+      "accent": "#ffb86b"
+    },
+    {
+      "id": 3,
+      "name": "Deep work block",
+      "streak": 12,
+      "completedToday": 1,
+      "accent": "#9d7bff"
+    },
+    {
+      "id": 4,
+      "name": "Stretch and walk",
+      "streak": 9,
+      "completedToday": 0,
+      "accent": "#6dff9b"
+    }
+  ],
+  "journalEntries": [
+    {
+      "id": 1,
+      "entryDate": "2026-04-08",
+      "mood": "Focused",
+      "highlight": "Finished the dashboard redesign and stayed under distraction budget."
+    },
+    {
+      "id": 2,
+      "entryDate": "2026-04-09",
+      "mood": "Balanced",
+      "highlight": "Protected a 45-minute focus block and cleared three admin tasks."
+    }
+  ],
+  "focusScenes": [
+    {
+      "id": 1,
+      "title": "Neon Rain Room",
+      "durationLabel": "25 min scene",
+      "description": "Animated city lights and rain ambience for quick focus sprints.",
+      "videoUrl": "https://www.youtube.com/embed/jfKfPfyJRdk?si=focus1"
+    },
+    {
+      "id": 2,
+      "title": "Ocean Depth Flow",
+      "durationLabel": "45 min scene",
+      "description": "Slow underwater motion for calm reading, planning, and writing.",
+      "videoUrl": "https://www.youtube.com/embed/rUxyKA_-grg?si=focus2"
+    },
+    {
+      "id": 3,
+      "title": "Sunrise Desk Loop",
+      "durationLabel": "60 min scene",
+      "description": "Warm daylight visuals to keep long-form work steady and bright.",
+      "videoUrl": "https://www.youtube.com/embed/5qap5aO4i9A?si=focus3"
+    }
+  ]
+}
